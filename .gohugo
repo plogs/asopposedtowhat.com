@@ -1,4 +1,4 @@
-hugo server
+hugo server -D
 
 # include Drafts
 # hugo server -D

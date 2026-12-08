@@ -5,7 +5,7 @@ test $# -eq 0 && {
     exit 1
 }
 
-name=$(echo $* | sed -e 's/ /-/g')
+name=$(echo "$@" | sed -e 's/ /-/g')
 
 hugo new posts/${name}.md
 

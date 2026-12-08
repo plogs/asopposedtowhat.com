@@ -10,6 +10,17 @@
 
 # Private notes
 .si
+/.SLAVES.txt
+/.footnotes
+/.image.example
+/StoryHour.txt
+/config.toml.MINIMAL
+/ideas.txt
+/midiastouch.txt
+
+# Generated: text2png output, old local build output
+/text2png.*
+/server/
 
 # Image source files (e.g. .xcf), kept local only
 /originals/
