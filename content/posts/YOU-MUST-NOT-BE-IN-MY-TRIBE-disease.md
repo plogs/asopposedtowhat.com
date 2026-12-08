@@ -21,12 +21,12 @@ other people because I saw it happen right before my eyes with our
 trans-family friends when they informed me that J.K.Rowling  was now
 anti-trans. This is one of those stories I've mentioned before.
 
-    They said she was anti-trans (which is BAD).
-    I said what did she [Rowling] say?
-    They said it's not what she said, it's what she wrote.
-    I said, Did you read what she wrote?
-    No they didn't read what she wrote.
-      They just knew that now J.K. Rowing was BAD.
+> They said she was anti-trans (which is BAD).\
+> I said what did she [Rowling] say?\
+> They said it's not what she said, it's what she wrote.\
+> I said, Did you read what she wrote?\
+> No they didn't read what she wrote.\
+> &emsp;They just knew that now J.K. Rowling was now BAD.
 
 So now come back to me and someone like Charlie Kirk.
 
