@@ -24,10 +24,10 @@ So from each with two good eyes, one was given to the blind.
 But that was not enough.
 
 On and on it went. Difference after difference was fixed, advantage
-after advantage removed; until one day at last, everyone was equal,
+after advantage removed, until one day at last, everyone was equal
 and all difference in the world was gone.
 
-Until one day at last, those who said difference is unfair all passed
+Until one day at last, those who'd said, "difference means unfair," all passed
 away.
 
 But no one noticed, no one cared.
