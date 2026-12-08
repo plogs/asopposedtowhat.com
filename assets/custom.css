@@ -82,3 +82,21 @@ body > header > div:first-child > a {
   display: flex;
   gap: 1.5rem;
 }
+
+/* Signpost picture on the About page (content/about.md), floated to the right
+   of the text. */
+.about-art {
+  float: right;
+  width: min(200px, 38%);
+  height: auto;
+  margin: 0.25rem 0 1rem 1.5rem;
+  border-radius: 4px;
+}
+@media (max-width: 480px) {
+  .about-art {
+    float: none;
+    display: block;
+    width: min(160px, 50%);
+    margin: 0 auto 1.5rem;
+  }
+}

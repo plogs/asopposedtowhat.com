@@ -44,7 +44,7 @@ build in `dist/` (git-ignored; delete old ones any time).
 | `layouts/partials/head.html`   | theme head + Libre Baskerville font link                 |
 | `layouts/partials/footer.html` | footer (`{year}` in `copyright` becomes the current year) |
 | `assets/custom.css`            | site CSS (font, JS-free phone nav, footer)               |
-| `static/`                      | copied as-is: `images/`, `videos/`, `CNAME`              |
+| `static/`                      | copied as-is: `images/`, `videos/`, `CNAME`, icons (`favicon.ico`, `apple-touch-icon.png`, `theme.png` = header icon) |
 | `originals/`                   | image source files (e.g. `.xcf`); not published or in git |
 
 Keep customizations out of `themes/` so the theme can be updated:
