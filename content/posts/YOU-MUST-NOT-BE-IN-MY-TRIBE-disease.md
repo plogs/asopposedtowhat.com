@@ -26,7 +26,7 @@ anti-trans. This is one of those stories I've mentioned before.
 > They said it's not what she said, it's what she wrote.\
 > I said, Did you read what she wrote?\
 > No they didn't read what she wrote.\
-> &emsp;They just knew that now J.K. Rowling was now BAD.
+> &emsp;They just knew that J.K. Rowling was now BAD.
 
 So now come back to me and someone like Charlie Kirk.
 
