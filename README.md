@@ -29,6 +29,7 @@ and are linked as `/images/name.jpg` (always start with `/`).
     git add -A && git commit -m "New post"
     ./deploy.sh --dry-run   # optional: build and list what would change
     ./deploy.sh             # build, copy into ../asopposedtowhat.com, commit, ask before pushing
+    ./deploy.sh --yes       # same, but push (go live) without asking
 
 `deploy.sh` refuses to run if anything is uncommitted. It keeps a bundle of every
 build in `dist/` (git-ignored; delete old ones any time).
