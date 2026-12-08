@@ -34,25 +34,25 @@ Let's give this phenomena a name. Let's call it the
 YOU-MUST-NOT-BE-IN-MY-TRIBE disease. The disease manifests itself
 like this.
 
-PERSON: Steve do you agree with some of Charlie Kirk's arguments.
+FRIEND: Steve do you agree with some of Charlie Kirk's arguments.
 
-Steve: Why yes. I agree with Charlie Kirk in many ways on DEI and in
+STEVE: Why yes. I agree with Charlie Kirk in many ways on DEI and in
 some ways on the TRANS issue (but not because of religious reasons).
 I don't agree with everything Charlie Kirk said, but I think in
 general he was more of a force for good in the world than for bad
-(even if he was Type 1 racist, which I don't think he was).
+(even if he was a Type-1 racist, which I don't think he was).
 
-PERSON: Your arguments sound like they are supportive of these ideologues. Why is that?
+FRIEND: Your arguments sound like they are supportive of these ideologues. Why is that?
 
-Steve: Because I agree with some of their arguments.
+STEVE: Because I agree with some of their arguments.
 
-PERSON: Exactly. So now do you understand why people don't understand
+FRIEND: Exactly. So now do you understand why people don't understand
 where you're coming from?
 
-Steve: I understand that many people are susceptible to the
+STEVE: I understand that many people are susceptible to the
 YOU-MUST-NOT-BE-IN-MY-TRIBE disease, if that's what you mean. My
 tribe has no name. In some ways I'm Republican. In some ways I'm
-Democrat. In some ways I'm Independent. Etc.
+Democrat. In some ways I'm Independent, etc.
 
 An ideologue is someone who sticks rigidly and passionately to a
 specific set of beliefs, principles, or political ideas---often
