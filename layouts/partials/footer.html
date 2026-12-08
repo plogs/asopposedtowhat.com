@@ -1,0 +1,14 @@
+<footer
+  class="site-footer mx-auto flex max-w-(--w) items-center px-8 text-xs tracking-wider uppercase opacity-60"
+>
+  <div class="mr-auto">
+    {{- with site.Copyright -}}{{ replace . "{year}" (string now.Year) }}{{- else -}}
+    &copy; {{ now.Year }}
+    <a class="link" href="{{ `` | absURL }}">{{ site.Title }}</a>
+    {{- end -}}
+  </div>
+  <div class="footer-links">
+    <a class="link" href="https://gohugo.io/" rel="noopener" target="_blank">powered by hugo</a>
+    <a class="link" href="https://github.com/nanxiaobei/hugo-paper" rel="noopener" target="_blank">hugo-paper</a>
+  </div>
+</footer>

@@ -1,0 +1,84 @@
+/* Site styles. This replaces the theme's empty assets/custom.css hook and is
+   concatenated after the theme's main.css, so themes/paper stays untouched. */
+
+body {
+  font-family: 'Libre Baskerville', serif;
+}
+
+/* Phones and tablets: hugo-paper hides the nav behind a JavaScript hamburger
+   menu. Show the links in the header instead, so they work without JS. */
+@media (max-width: 63.99rem) {
+  .btn-menu {
+    display: none;
+  }
+  .nav-wrapper {
+    position: static;
+    height: auto;
+    flex-direction: row;
+    align-items: center;
+    padding-bottom: 0;
+    background: transparent !important;
+  }
+  /* The theme's dark-mode backdrop for the open menu would cover the page. */
+  .nav-wrapper::before {
+    display: none;
+  }
+  .nav-wrapper nav {
+    display: flex;
+    gap: 1.5rem;
+  }
+  .nav-wrapper nav a {
+    font-size: 1rem;
+    line-height: 4.5rem;
+  }
+}
+
+/* Site name in bold, as it was with the older hugo-paper. */
+body > header > div:first-child > a {
+  font-weight: 700;
+}
+
+/* Phones: the site name is long, so the nav goes on a second row under it
+   (site name + dark-mode toggle on the first row). */
+@media (max-width: 41.99rem) {
+  body > header {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 1rem;
+  }
+  body > header > div:first-child {
+    width: 100%;
+  }
+  .nav-wrapper {
+    width: 100%;
+    justify-content: flex-start;
+  }
+  .nav-wrapper nav a {
+    line-height: 3rem;
+  }
+}
+
+/* Narrow phones: smaller side margins (header, page and footer alike) so the
+   site name and toggle fit on one line down to 320px. */
+@media (max-width: 400px) {
+  body > header,
+  body > main,
+  .site-footer {
+    padding-inline: 1.25rem;
+  }
+  body > header > div:first-child > a {
+    font-size: 1.25rem;
+  }
+}
+
+/* Footer (layouts/partials/footer.html): wrap instead of squeezing on phones. */
+.site-footer {
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  min-height: 4.5rem;
+  padding-block: 1rem;
+}
+.site-footer .footer-links {
+  display: flex;
+  gap: 1.5rem;
+}

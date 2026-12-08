@@ -1,4 +1,15 @@
-themes/tale
-public/
-*.lock
+# Hugo output and caches
+/public/
+/resources/_gen/
+/dist/
+.hugo_build.lock
+
+# Old, unused themes (kept on disk, not in git)
+/themes/tale/
+/themes/minimal/
+
+# Private notes
 .si
+
+# Image source files (e.g. .xcf), kept local only
+/originals/
