@@ -1,7 +1,7 @@
 ---
 title: "YOU-MUST-NOT-BE-IN-MY-TRIBE Disease"
 date: 2026-12-08T12:50:57-08:00
-draft: true
+draft: false
 ---
 
 # A concerned friend writes...
