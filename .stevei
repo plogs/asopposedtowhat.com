@@ -1,3 +1,50 @@
+_ how do I add a new post?
+ 
+_ From this folder (asopposedtowhat.com.src):
+  
+  1. Create it
+  ./.mknewpost my post title
+  This creates content/posts/my-post-title.md. The file starts with this:
+  ---
+  title: "My Post Title"
+  date: 2026-12-08T...
+  draft: true
+  ---
+  The URL will be /posts/my-post-title/.
+ 
+  2. Write it
+ 
+  Write the post in Markdown below the second ---. ./.edit lists the files by number so you can
+  open one in vim. For an image, put it in static/images/ and link it with a leading /:
+  ![description of the picture](/images/my-picture.jpg)
+ 
+  3. Preview it
+  hugo server -D
+  Open http://localhost:1313/. -D shows drafts too, and the page reloads each time you save.
+ 
+  4. Publish it
+ 
+  Change draft: true to draft: false, then:
+  git add -A && git commit -m "New post: my post title"
+  ./deploy.sh
+  deploy.sh builds the site, commits it in ../asopposedtowhat.com, and asks [y/N] before pushing.
+  Answering y puts it live, usually within a minute or two.
+ 
+  Posts are listed newest first by their date:. A post with a future date won't be published until
+  that date has passed and you deploy again.
+
+
+
+
+
+
+
+
+
+
+
+
+
 layouts/partials/index/introduction.html
 
 
