@@ -17,6 +17,7 @@
 /config.toml.MINIMAL
 /ideas.txt
 /midiastouch.txt
+/.resume
 
 # Generated: text2png output, old local build output
 /text2png.*

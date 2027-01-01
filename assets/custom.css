@@ -100,3 +100,54 @@ body > header > div:first-child > a {
     margin: 0 auto 1.5rem;
   }
 }
+
+/* Centered photo with caption and credit link, from the {{< figure ... class="centered-figure" >}}
+   shortcode (content/posts/dei-elephant.md). Same rules as on thinkharderbook.com. */
+.centered-figure {
+    text-align: center;
+    margin: 2em auto;
+}
+
+.centered-figure img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.centered-figure figcaption {
+    text-align: center;
+    font-size: 0.85em;
+    font-style: italic;
+    color: #777;
+    margin-top: 0.5em;
+}
+
+.centered-figure figcaption p {
+    margin: 0;
+}
+
+.centered-figure figcaption a {
+    display: block;
+    font-size: 0.85em;
+    font-style: normal;
+    margin-top: 0.3em;
+    color: #888;
+    text-decoration: none;
+}
+
+.centered-figure figcaption a:hover {
+    text-decoration: underline;
+}
+
+/* Phones: a table wider than the screen (e.g. a long column heading like
+   "Over/Underrepresentation") scrolls sideways inside itself instead of
+   widening the whole page. */
+@media (max-width: 41.99rem) {
+  main table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    font-size: 0.875em;
+  }
+}

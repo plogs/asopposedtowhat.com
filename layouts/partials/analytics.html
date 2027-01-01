@@ -1,0 +1,8 @@
+{{- /* Cloudflare Web Analytics (cookieless). Only in production builds (deploy.sh's plain `hugo`),
+       never under `hugo server`, and only once site.Params.cloudflareAnalyticsToken is set in
+       config.toml. The comment lines go through safeHTML because Go templates strip HTML comments. */ -}}
+{{- with site.Params.cloudflareAnalyticsToken }}{{ if hugo.IsProduction }}
+{{ "<!-- Cloudflare Web Analytics -->" | safeHTML }}
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "{{ . }}"}'></script>
+{{ "<!-- End Cloudflare Web Analytics -->" | safeHTML }}
+{{- end }}{{ end }}

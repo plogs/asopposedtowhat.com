@@ -12,11 +12,32 @@ copyright = "Copyright {year} Steve Isaacson"
 # No tag/category pages; the site doesn't use them.
 disableKinds = ["taxonomy", "term"]
 
-[services.googleAnalytics]
-  ID = "G-B4P34ZJVFM"   # only added to production builds (hugo / deploy.sh)
+# Generate /robots.txt (allows all crawlers, points to the sitemap; layouts/robots.txt).
+enableRobotsTXT = true
+
+# The homepage also gets /llms.txt, a plain-text guide to the site for AI tools
+# (layouts/index.llms.txt).
+[outputs]
+  home = ["HTML", "RSS", "llms"]
+
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
 
 [params]
   color = "light"       # hugo-paper background: linen, wheat, gray, light
+  # Search-engine description of the homepage and post lists (wording from the About page).
+  # Author name for the author meta tag and search-engine data (not shown on pages).
+  authorName = "Steve Isaacson"
+  description = "A collection of thought-provoking and possibly entertaining essays."
+  # Link-preview picture for pages that don't set their own `images:` (1200x630).
+  images = ["images/share.jpg"]
+  imagesAlt = "AsOpposedToWhat.com: a signpost with arrows pointing opposite ways, beside the site name"
+  # Cloudflare Web Analytics token for this site (Cloudflare dashboard > Web Analytics).
+  # Added to production builds only (layouts/partials/analytics.html). Empty = no analytics.
+  cloudflareAnalyticsToken = ""
 
 [menu]
   [[menu.main]]

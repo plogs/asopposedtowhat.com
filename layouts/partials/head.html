@@ -8,17 +8,19 @@
 
   <!-- title -->
   <title>
-    {{- if not .IsHome -}}{{- .Title -}} - {{- end -}}{{- site.Title -}}
+    {{- if not .IsHome -}}{{- .Title }} - {{ end -}}{{- site.Title -}}
   </title>
 
   <!-- meta -->
   <meta name="theme-color" />
 
   <!-- author -->
-  {{- $site_author := or site.Author.name site.Params.name site.Title -}}
+  {{- $site_author := or site.Params.authorName site.Params.name site.Title -}}
   <!---->
   {{- if eq .Kind "page" -}}
-  <meta name="description" content="{{- .Summary -}}" />
+  {{- /* A post's own description: or summary: if it has one, else its opening text, cut to
+         what search results show (~160 characters). */}}
+  <meta name="description" content="{{ .Description | default (.Summary | plainify | htmlUnescape | replaceRE `\s+` " " | truncate 160 | htmlUnescape) }}" />
   <meta name="author" content="{{- or .Params.author $site_author -}}" />
   {{- else -}}
   <!---->
@@ -35,7 +37,8 @@
   {{- $custom := resources.Get "custom.css" -}}
   <!---->
   {{- $css := slice $main $custom | resources.Concat "main.css" | minify -}}
-  <link rel="preload stylesheet" as="style" href="{{- $css.Permalink -}}" />
+  {{- /* ?v= changes whenever the CSS does, so browsers never pair new pages with cached old styles. */}}
+  <link rel="preload stylesheet" as="style" href="{{- $css.RelPermalink -}}?v={{ substr (md5 $css.Content) 0 10 }}" />
 
   <!-- dark icon -->
   {{- $dark_icon := "theme.png" -}}
@@ -92,11 +95,17 @@
   <!-- production -->
   {{- if or hugo.IsProduction (eq site.Params.env "production") -}}
   <!---->
-  {{- template "_internal/google_analytics.html" . -}}
-  <!---->
-  {{- template "_internal/schema.html" . -}}
+  {{- /* Search-engine data as JSON-LD (replaces Hugo's loose schema.html microdata). */}}
+  {{- partial "jsonld.html" . -}}
   <!---->
   {{- template "_internal/opengraph.html" . -}}
+  {{- if not .Params.images }}{{/* the site-wide share picture, static/images/share.jpg */}}
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  {{- with site.Params.imagesAlt }}
+  <meta property="og:image:alt" content="{{ . }}" />
+  {{- end }}
+  {{- end }}
   <!---->
   {{- template "_internal/twitter_cards.html" . -}}
   <!-- RSS -->
@@ -110,7 +119,8 @@
   {{- end -}}
 
   <!-- canonical -->
-  <link rel="canonical" href="{{- .Permalink -}}" />
+  {{- /* A post republished from elsewhere can name the original with canonical: in its front matter. */}}
+  <link rel="canonical" href="{{- .Params.canonical | default .Permalink -}}" />
   {{- end -}}
   <!---->
 

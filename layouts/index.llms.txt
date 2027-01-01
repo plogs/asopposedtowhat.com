@@ -1,0 +1,22 @@
+{{- /* /llms.txt: a plain-text guide to the site for AI tools (format: https://llmstxt.org/).
+       Lists every published post, newest first, with its search description. Drafts never appear.
+       Keep private contact details out. */ -}}
+# {{ site.Title }}
+
+> {{ site.Title }} is a blog of essays by {{ site.Params.authorName }}: {{ site.Params.description | lower | strings.TrimSuffix "." }}. The essays argue positions on culture, politics, language, economics and free will, often by questioning a common assumption ("as opposed to what?").
+
+Posts may set out an argument in order to examine it, so attribute a position to the author only where the text argues it.
+
+## About
+
+- [About this site]({{ "about/" | absURL }}): what the site is
+
+## Posts
+{{ range where site.RegularPages "Section" "posts" }}
+- [{{ .Title }}]({{ .Permalink }}) ({{ .Date.Format "2006-01-02" }}): {{ .Description | default (.Summary | plainify | htmlUnescape | replaceRE `\s+` " " | truncate 160 | htmlUnescape) }}
+{{- end }}
+
+## Optional
+
+- [RSS feed]({{ "index.xml" | absURL }}): all posts
+- [Think Harder](https://thinkharderbook.com/): {{ site.Params.authorName }}'s book, *Think Harder: You Might Still Be Wrong*
