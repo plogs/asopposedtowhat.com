@@ -37,7 +37,7 @@ enableRobotsTXT = true
   imagesAlt = "AsOpposedToWhat.com: a signpost with arrows pointing opposite ways, beside the site name"
   # Cloudflare Web Analytics token for this site (Cloudflare dashboard > Web Analytics).
   # Added to production builds only (layouts/partials/analytics.html). Empty = no analytics.
-  cloudflareAnalyticsToken = ""
+  cloudflareAnalyticsToken = "028495e69dc24f94b300108b676f937c"
 
 [menu]
   [[menu.main]]
