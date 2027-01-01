@@ -134,7 +134,8 @@ only disrespectful and hurtful, but also oppressive," says The University of
 Wisconsin, Milwaukee. Indeed, "When someone is referred to with the
 wrong pronoun, it can make them feel disrespected, invalidated,
 dismissed, alienated, or [gentry] dysphoric."
-https://uwm.edu/lgbtrc/support/gender-pronouns/
+https://web.archive.org/web/20220225092328/https://uwm.edu/lgbtrc/support/gender-pronouns/
+(archived copy; the university has since removed the page)
 
 [^4]: Believe it or not, some even suggest that the use of _they_ as a
 pronoun is now also unsuitable. Why? Because _they/them_ pronouns are
